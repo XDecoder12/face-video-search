@@ -1,0 +1,32 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Generated results and downloaded videos
+output/
+downloads/
+
+# Personal target/reference face photos
+target_*.png
+target_*.jpg
+target_*.jpeg
+target_*.webp
+target_*.bmp
+
+# Video files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
